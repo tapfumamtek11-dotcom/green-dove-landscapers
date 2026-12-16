@@ -1,0 +1,20 @@
+# Green Dove Landscapers — Borrowdale & Harare, Zimbabwe
+
+> Landscaping Services, Industrial & Commercial Paving, Rockery Design, Dry Rockeries, Fountains & Water Features, and Affordable Instant Lawn Sales (Kikuyu, Buffalo, Durban, Giant Buffalo).
+
+## Contact & Service Area
+- **Business Name:** Green Dove Landscapers
+- **Primary Base:** Borrowdale, Harare, Zimbabwe
+- **Areas Served:** Borrowdale, Borrowdale Brooke, Helensvale, Vainona, Pomona, Mount Pleasant, Chisipite, Ballantyne Park, Glen Lorne, and Greater Harare (Residential, Commercial & Industrial)
+- **WhatsApp / Phone:** +263 71 435 7300 (0714357300)
+- **Email:** greendovelandscapers@gmail.com
+
+## Core Services
+1. **Instant Lawn Sales & Installation (All Types at Affordable Prices):** Kikuyu, Buffalo, Durban, and Giant Buffalo.
+2. **Paving (Industrial, Commercial & Residential):** Driveways, pathways, factory/commercial yards, walkways, and edging.
+3. **Rockery Design & Dry Rockery:** Custom boulder rockeries, ornamental planting, and low-water dry rockeries.
+4. **Fountains & Water Features:** Custom courtyard fountains and architectural water features.
+5. **Full Landscaping:** Ground prep, topsoil supply, garden layout, and outdoor transformations.
+
+## Website Architecture
+- Designed and engineered by **Websmith Studio** (https://websmith-studio.vercel.app/).
